@@ -1,0 +1,24 @@
+[workspace]
+resolver = "3"
+members = ["threads", "e2e"]
+default-members = ["threads"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+repository = "https://github.com/kumikit/kumikit-plugin-threads"
+publish = false
+
+[workspace.dependencies]
+# Pinned to ../kumikit during M7 development; scripts/pin.sh switches to git rev on release.
+kumikit-tool = { path = "../kumikit/sdk/rust-tool" }
+serde_json = "1.0.154"
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"

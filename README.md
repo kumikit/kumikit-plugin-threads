@@ -1,3 +1,8 @@
+> **Archived.** `kumikit.threads` now lives in the main repository,
+> [`kumikit/kumikit` → `plugins/threads`](https://github.com/kumikit/kumikit/tree/main/plugins/threads),
+> and ships preinstalled with Kumikit since `v0.1.0-m8.1`. This repository is no longer
+> updated; open issues and pull requests in [kumikit/kumikit](https://github.com/kumikit/kumikit).
+
 # kumikit-plugin-threads
 
 First-party Kumikit core plugin (`kumikit.threads`) providing agent tools for thread
